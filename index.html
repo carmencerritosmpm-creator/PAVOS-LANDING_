@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PA'VO$ – Tu chero digital pa' cuidar el pisto</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo-area">
+        <img src="assets/logo-pavos.png" alt="Logo Pa'Vo$" class="logo" />
+        <span class="tagline">App web de organización y bienestar financiero</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#problema">Problema</a>
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#flujo">Cómo funciona</a>
+        <a href="#demo">Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="badge">Nueva • Hecha pa' vos</div>
+          <h1>Tu chero digital pa' cuidar el pisto <span class="no-stress">sin estrés</span>.</h1>
+          <p class="hero-subtitle">
+            PA'VO$ es una app web que te ayuda a ver en qué se te va el pisto, 
+            organizar tus gastos y ahorrar sin dejar tus gustitos.
+          </p>
+          <div class="hero-cta">
+            <a href="#demo" class="btn-primary">Probar demo</a>
+            <button class="btn-ghost" id="scrollToProblema">Ver por qué existe</button>
+          </div>
+          <p class="small-note">
+            No somos banco. Somos ese chero digital que te dice la neta de tus gastos, 
+            pero sin juzgarte.
+          </p>
+        </div>
+
+        <div class="hero-card">
+          <div class="phone-mock">
+            <div class="phone-top">
+              <span class="pill pill-light">Balance del mes</span>
+              <span class="amount-main">$ 325.40</span>
+              <span class="label-main">Te queda disponible</span>
+            </div>
+            <div class="phone-body">
+              <div class="circle-chart">
+                <div class="circle-center">
+                  <span class="chart-label">Ahorro</span>
+                  <span class="chart-value">35%</span>
+                </div>
+              </div>
+              <div class="legend">
+                <div class="legend-item">
+                  <span class="dot dot-food"></span>
+                  Comida
+                </div>
+                <div class="legend-item">
+                  <span class="dot dot-fun"></span>
+                  Gustitos
+                </div>
+                <div class="legend-item">
+                  <span class="dot dot-basic"></span>
+                  Básicos
+                </div>
+              </div>
+              <div class="quick-actions">
+                <button class="qa-btn" data-demo="gasto">+ Agregar gasto</button>
+                <button class="qa-btn" data-demo="tip">Ver tip del día</button>
+              </div>
+              <div id="demoOutput" class="demo-output">
+                Tocá un botón para ver la magia de PA'VO$ ✨
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section class="section" id="problema">
+      <div class="container two-column">
+        <div>
+          <h2>El problema: el pisto se va y ni sabés cómo.</h2>
+          <p>
+            Más del <strong>60 % de los jóvenes</strong> dice que no logra ahorrar 
+            porque no sabe cómo organizar sus gastos y no tiene claro a dónde 
+            se va su dinero.
+          </p>
+          <p>
+            En El Salvador, muchos jóvenes simplemente <strong>no llegan con pisto 
+            a fin de mes</strong> y sienten que organizar sus finanzas es complicado, 
+            aburrido o “muy de banco”.
+          </p>
+        </div>
+        <div class="problem-card">
+          <h3>PA'VO$ llega pa' cambiar eso</h3>
+          <ul class="check-list">
+            <li>Lenguaje real, cercano y salvadoreño.</li>
+            <li>Interfaz simple, colorida y nada intimidante.</li>
+            <li>Gastos clasificados en categorías que sí usás.</li>
+            <li>Gráficas claras para ver a dónde se va el pisto.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ ES -->
+    <section class="section alt" id="que-es">
+      <div class="container two-column">
+        <div>
+          <h2>¿Qué es PA'VO$?</h2>
+          <p>
+            PA'VO$ es una <strong>app web de organización y bienestar financiero</strong>, 
+            diseñada pa' vos: joven, dinámico y realista.
+          </p>
+          <p>Te acompaña a:</p>
+          <ul class="icon-list">
+            <li>Registrar tus gastos del día de forma rápida.</li>
+            <li>Clasificarlos en categorías como comida, básicos, gym o “gustitos”.</li>
+            <li>Ver resúmenes y gráficas simples y estéticas.</li>
+            <li>Recibir recordatorios y tips con humor, sin regaños.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mini-card-grid">
+            <article class="mini-card">
+              <h3>Funcionales</h3>
+              <p>Control rápido de gastos, totales automáticos y resúmenes visuales.</p>
+            </article>
+            <article class="mini-card">
+              <h3>Emocionales</h3>
+              <p>Sentís control y tranquilidad sin dejar de disfrutar.</p>
+            </article>
+            <article class="mini-card">
+              <h3>Estéticos</h3>
+              <p>Diseño limpio, con colores frescos y toques gamificados.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <h2>¿Por qué usarla?</h2>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <span class="badge-soft">Pa' organizar</span>
+            <h3>Sabés en qué se va el pisto</h3>
+            <p>Registrás tus gastos en segundos y los ves agrupados por categoría.</p>
+          </div>
+          <div class="benefit-card">
+            <span class="badge-soft">Pa' aprender</span>
+            <h3>Tips con humor, no con miedo</h3>
+            <p>Recibís consejitos ligeros que te ayudan a mejorar tus hábitos.</p>
+          </div>
+          <div class="benefit-card">
+            <span class="badge-soft">Pa' ahorrar</span>
+            <h3>Ahorro realista</h3>
+            <p>Planeás cuánto querés ahorrar sin dejar de lado tus antojos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLUJO -->
+    <section class="section alt" id="flujo">
+      <div class="container">
+        <h2>Así funciona el flujo básico</h2>
+        <div class="flow-grid">
+          <div class="flow-step">
+            <span class="step-number">1</span>
+            <h3>Elegís qué querés hacer</h3>
+            <p>Agregar gasto, ver historial o salir. Todo claro desde el inicio.</p>
+          </div>
+          <div class="flow-step">
+            <span class="step-number">2</span>
+            <h3>Ingresás tu gasto</h3>
+            <p>Colocás el monto en formato 00.00 y elegís una categoría.</p>
+          </div>
+          <div class="flow-step">
+            <span class="step-number">3</span>
+            <h3>PA'VO$ valida los datos</h3>
+            <p>Si el monto no es válido, te avisa con un mensaje amigable.</p>
+          </div>
+          <div class="flow-step">
+            <span class="step-number">4</span>
+            <h3>Se guarda y se clasifica</h3>
+            <p>El gasto se almacena según la categoría que seleccionaste.</p>
+          </div>
+          <div class="flow-step">
+            <span class="step-number">5</span>
+            <h3>Ves tu resumen</h3>
+            <p>Un resumen visual te muestra tus gastos y tu avance de ahorro.</p>
+          </div>
+        </div>
+        <p class="flow-note">
+          Detrás de este flujo, PA'VO$ utiliza estructuras condicionales y ciclos 
+          en JavaScript (if/else, while, for) para simular las decisiones del usuario.
+        </p>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section class="section" id="demo">
+      <div class="container two-column">
+        <div>
+          <h2>Demo sencilla en el navegador</h2>
+          <p>
+            Esta primera versión de PA'VO$ está desarrollada con 
+            <strong>HTML, CSS y JavaScript</strong>. Aquí podés probar un simulador 
+            básico de registro de gastos, ideal para la etapa de prototipo.
+          </p>
+          <p>
+            Más adelante, el sistema podrá conectarse con bases de datos, APIs de 
+            ahorro inteligente y bancos locales.
+          </p>
+        </div>
+        <div class="demo-card">
+          <h3>Registrar un gasto rápido</h3>
+          <form id="expenseForm" class="demo-form">
+            <label for="amount">Monto (USD)</label>
+            <input type="number" id="amount" step="0.01" min="0" placeholder="Ej. 5.75" required />
+            
+            <label for="category">Categoría</label>
+            <select id="category" required>
+              <option value="">Seleccioná una opción</option>
+              <option>Comida</option>
+              <option>Gasto hormiga</option>
+              <option>Gimnasio</option>
+              <option>Básicos</option>
+              <option>Otros</option>
+            </select>
+
+            <label for="date">Fecha</label>
+            <input type="date" id="date" required />
+
+            <button type="submit" class="btn-primary full">Agregar gasto</button>
+          </form>
+
+          <div class="demo-list">
+            <h4>Gastos agregados (demo)</h4>
+            <ul id="expensesList"></ul>
+            <p id="totalOutput" class="total-output">Total: $0.00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>PA'VO$ • App financiera hecha pa’ vos.</p>
+      <p class="footer-small">
+        Proyecto académico – Lógica Aplicada & Desarrollo Web. 
+        Adriana Calidonio · Marcela Cerritos · Leilani Soto · 4to año.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
